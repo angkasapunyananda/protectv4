@@ -37,7 +37,7 @@ class NodeController extends Controller
     {
         $user = Auth::user();
         if (!$user || $user->id !== 1) {
-            abort(403, ' 𝙰𝙺𝚂𝙴𝚂 𝙳𝙸 𝚃𝙾𝙻𝙰𝙺! 𝙷𝙰𝙽𝚈𝙰 𝙰𝙳𝙼𝙸𝙽 𝙸𝙳 1 𝚈𝙰𝙽𝙶 𝙱𝙸𝚂𝙰 𝙰𝙺𝚂𝙴𝚂 𝙼𝙴𝙽𝚄 𝙽𝙾𝙳𝙴. 𝙰𝙽𝙶𝙺𝙰𝚂𝙰 𝙿𝚁𝙾𝚃𝙴𝙲𝚃 𝙰𝙽𝚃𝙸 𝙰𝙺𝚂𝙴𝚂 𝙼𝙴𝙽𝚄 𝙽𝙾𝙳𝙴 𝚄𝚂𝙴𝚁 𝙰𝙲𝚃𝙸𝚅𝙴');
+            abort(403, ' 𝙰𝙺𝚂𝙴𝚂 𝙳𝙸 𝚃𝙾𝙻𝙰𝙺! 𝙷𝙰𝙽𝚈𝙰 𝙰𝙳𝙼𝙸𝙽 𝙸𝙳 1 𝚈𝙰𝙽𝙶 𝙱𝙸𝚂𝙰 𝙰𝙺𝚂𝙴𝚂 𝙼𝙴𝙽𝚄 𝙽𝙾𝙳𝙴. 𝙰𝙽𝙶𝙺𝙰𝚂𝙰 𝙿𝚁𝙾𝚃𝙴𝙲𝚃 𝙰𝙽𝚃𝙸 𝙰𝙺𝚂𝙴𝚂 𝙼𝙴𝙽𝚄 𝙽𝙾𝙳𝙴 𝙰𝙲𝚃𝙸𝚅𝙴');
         }
         $nodes = QueryBuilder::for(
             Node::query()->with('location')->withCount('servers')
